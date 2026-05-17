@@ -1,0 +1,5 @@
+URL: https://example.com
+Title: Example Domain
+Links found: 1
+
+https://iana.org/domains/example
